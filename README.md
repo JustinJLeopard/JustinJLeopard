@@ -8,9 +8,9 @@ I care about the unglamorous parts of agent systems: the queue, trace, sandbox, 
 
 | Surface | Maturity | What to inspect |
 | --- | --- | --- |
-| [JustAI](https://github.com/JustinJLeopard/JustAI) | Prototype | How one person and a team of AI agents plan work, hand it over and check it. Today it plans and stops for approval; it does not run the tasks yet. |
+| [JustAI](https://github.com/JustinJLeopard/JustAI) | Prototype | How one person and a team of AI agents plan work, hand it over and check it. Today it plans and stops risky tasks for approval; it does not run the tasks yet. |
 | [JustAI demo](https://justai-demo.vercel.app) | Simulation | A scripted sprint that walks you through the screens: plan, cost and latency. |
-| [runlens](https://github.com/JustinJLeopard/runlens) | Prototype | Finds the loop that burns the money in an agent's run. The agent reads the same page you do, and proposes a guard for you to accept. |
+| [runlens](https://github.com/JustinJLeopard/runlens) | Prototype | Finds the loop that burns the money in an agent's run, shown on sample data. The agent reads the same page you do, and proposes a guard for you to review. |
 | [Common Ground](https://github.com/JustinJLeopard/common-ground-webmcp) | Prototype | A fixed budget an agent can reason about but never move. Five read-only tools propose; only a person applies. |
 | [safe-mini](https://github.com/JustinJLeopard/safe-mini) | Alpha substrate | Policy-guarded local bash-action loop. Built-in executors run in the host process; isolation requires an injected executor boundary. |
 | [route-mini](https://github.com/JustinJLeopard/route-mini) | Reference | Deterministic multi-provider routing policy with fallback, budget, latency targets, and decision records. |
